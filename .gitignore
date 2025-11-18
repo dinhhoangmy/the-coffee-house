@@ -1,0 +1,14 @@
+.env
+/node_modules
+/public/hot
+/public/images
+/public/storage/uploads
+storage/app/images/
+storage/logs/
+/storage/*.key
+/vendor
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
